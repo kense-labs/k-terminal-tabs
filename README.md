@@ -1,6 +1,6 @@
 # k-terminal-tabs
 
-K1253 · 终端页签 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1253 · 终端页签 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端多页签栏切换器，支持相对左右步进循环切换与直接索引定位，拒绝空页签栏。
 
@@ -11,7 +11,7 @@ K1253 · 终端页签 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_tabs;`：
 
 ```sh
-k add kense-labs/k-terminal-tabs --version "^0.1.0"
+k add kense-labs/k-terminal-tabs --version "^0.1.1"
 k lock
 k audit
 ```
