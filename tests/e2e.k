@@ -11,5 +11,11 @@ fn main() {
 
     let abs_r = terminal_tabs::switch_tab(4, 3, false, 1);
     assert(abs_r.ok && abs_r.active == 1);
+    assert(terminal_tabs::tabs_diagnostic(0) == "ok");
+    assert(terminal_tabs::tabs_diagnostic(1) == "invalid_tab_bar");
+    assert(terminal_tabs::tabs_diagnostic(2) == "tab_index_out_of_range");
+    assert(terminal_tabs::tabs_diagnostic(99) == "unknown_error");
+    let cov_r_1 = terminal_tabs::switch_tab(0, 0, true, -1);
+    assert(!cov_r_1.ok && cov_r_1.rc == 1);
     print("E2E OK");
 }
