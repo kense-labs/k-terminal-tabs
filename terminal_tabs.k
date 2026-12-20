@@ -1,7 +1,7 @@
 namespace terminal_tabs;
 
 import std;
-import .internal.core;
+import .internal.terminal_tabs_core;
 
 struct TermTabResult {
     ok:     bool = false,
