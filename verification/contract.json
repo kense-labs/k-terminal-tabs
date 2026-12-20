@@ -1,0 +1,8 @@
+{
+  "scope": "终端多页签栏切换器，支持相对左右步进循环切换与直接索引定位，拒绝空页签栏。",
+  "domain": "页签数、当前页签、绝对/相对模式与目标值共 48 组终端页签验证。",
+  "mutant": [
+    "    let next = ((cur + arg) % count + count) % count;",
+    "    let next = cur;"
+  ]
+}
