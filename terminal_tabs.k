@@ -9,14 +9,14 @@ struct TermTabResult {
     active: i64  = 0,
 }
 
-fn tabs_diagnostic(rc: i64) -> const u8[:] {
+inline fn tabs_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_tab_bar"; }
     if rc == 2 { return "tab_index_out_of_range"; }
     return "unknown_error";
 }
 
-fn switch_tab(count: i64, cur: i64, relative: bool, arg: i64) -> TermTabResult {
+inline fn switch_tab(count: i64, cur: i64, relative: bool, arg: i64) -> TermTabResult {
     if count <= 0 || cur < 0 || cur >= count {
         return TermTabResult { ok: false, rc: 1, .. };
     }
